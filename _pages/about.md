@@ -70,7 +70,7 @@ Selected publications
 
 News
 ======
-{%- assign news_sorted = site.data.news | sort: "date" | reverse -%}
+{% assign news_sorted = site.data.news | sort: "date" | reverse -%}
 {%- assign news_visible = 5 -%}
 <ul class="news-list">
 {%- for item in news_sorted limit: news_visible %}
