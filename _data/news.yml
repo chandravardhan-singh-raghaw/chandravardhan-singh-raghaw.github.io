@@ -1,0 +1,38 @@
+# News items. Add a new entry anywhere in this file; the site sorts by `date` (newest first).
+# `date` is YYYY-MM-DD and is also used to show the month (e.g. "Nov 2026").
+# If you only know the month, use the 1st (or any day): only the month and year are displayed.
+# `text` may contain HTML such as <b>bold</b> and <i>italic</i>. Keep it inside double quotes.
+# Show the latest 5 on the About page; the rest go under "Show older news" automatically.
+
+- date: "2026-11-20"   # Nov 2026
+  text: "Keynote/Invited Speaker at the 9th International Conference on Emerging Technologies in Computer Engineering (<b>ICETCE-2026</b>, 20–21 Nov 2026): <i>Responsible AI and Green Digital Infrastructure for Sustainable FinTech and Smart Societies</i>."
+
+- date: "2026-11-12"   # Nov 2026
+  text: "Appointed Principal Investigator of a 12-month study, <i>Building an Intelligence Layer for Cancer Registry Data of ICMR-NINE Using Foundation Models</i>, in collaboration with ICMR-NINE and the National Cancer Registry Programme (NCRP), with Dr. Saravanan Vijayakumar (ICMR-NINE) as Co-PI. Funded by the TANUH Foundation."
+
+- date: "2026-10-27"   # Oct 2026
+  text: "<b>CliQ-RRG</b>, our clinical-knowledge guided, QA-style radiology report generator, accepted at <i>Findings of EMNLP 2026</i>."
+
+- date: "2026-10-26"   # Oct 2026
+  text: "Participated in the <b>CBR AI Conclave for Healthy Brain Aging</b>, organised by the Centre for Brain Research, IISc Bengaluru (26–27 Oct 2026, J N Tata Auditorium, IISc)."
+
+- date: "2026-08-20"   # Aug 2026
+  text: "Successfully defended my Ph.D. in Computer Science and Engineering at IIT Indore."
+
+- date: "2026-08-10"   # Aug 2026
+  text: "<b>H-SemiS</b>, hierarchical semi- and self-supervised learning for knee osteoarthritis grading, published in <i>Expert Systems with Applications</i>."
+
+- date: "2026-07-01"   # Jul 2026
+  text: "Joined the AI Centre of Excellence in Healthcare (TANUH), IISc Bengaluru, as a Postdoctoral Researcher, working on Indian brain foundation models."
+
+- date: "2026-02-01"   # Feb 2026
+  text: "Received the Best Research Presentation and Best Poster Presentation awards at Symposium 4.0, Dept. of CSE, IIT Indore."
+
+- date: "2026-01-01"   # Jan 2026
+  text: "Best Poster Presentation at the Research and Industrial Conclave (RIC 2026), IIT Indore."
+
+- date: "2025-12-01"   # Dec 2025
+  text: "<b>T-MPEDNet</b>, for liver and tumor segmentation in CT, published in <i>Biomedical Signal Processing and Control</i>."
+
+- date: "2025-07-01"   # Jul 2025
+  text: "Best Presentation Award at the IEEE CIS Summer School on Generative AI, IIT Indore."

@@ -92,6 +92,13 @@
 .news-list li { display: grid; grid-template-columns: 6em 1fr; gap: 0.8em; padding: 0.5em 0; border-bottom: 1px solid var(--global-border-color); font-size: 0.95em; text-align: left; }
 .news-list time { color: var(--global-text-color-light); font-variant-numeric: tabular-nums; white-space: nowrap; }
 @media (max-width: 480px) { .news-list li { grid-template-columns: 1fr; gap: 0.1em; } }
+.news-more { margin: 0 0 1em; }
+.news-more summary { cursor: pointer; font-size: 0.9em; color: var(--global-link-color); padding: 0.4em 0; list-style: none; user-select: none; }
+.news-more summary::-webkit-details-marker { display: none; }
+.news-more summary::before { content: "\25B8"; display: inline-block; width: 1em; transition: transform 0.15s; }
+.news-more[open] summary::before { transform: rotate(90deg); }
+.news-more[open] summary { font-size: 0.9em; }
+.news-more .news-list { margin-top: 0; }
 
 /* ---------- Academic service ---------- */
 .svc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; margin-top: 1em; }
