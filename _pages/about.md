@@ -70,14 +70,17 @@ Selected publications
 
 News
 ======
-{%- assign news_sorted = site.data.news | sort: "date" | reverse -%}
+{% assign news_sorted = site.data.news | sort: "date" | reverse -%}
 {%- assign news_visible = 5 -%}
+{%- assign news_max = 20 -%}
 <ul class="news-list">
 {%- for item in news_sorted limit: news_visible %}
 <li><time>{{ item.date | date: "%b %Y" }}</time><span>{{ item.text }}</span></li>
 {%- endfor %}
 </ul>
-{%- if news_sorted.size > news_visible %}
+{%- if news_sorted.size > news_max %}
+<p class="see-all"><a href="{{ site.baseurl }}/news/">All news ({{ news_sorted.size }}) &rarr;</a></p>
+{%- elsif news_sorted.size > news_visible %}
 <details class="news-more">
 <summary>Show older news ({{ news_sorted.size | minus: news_visible }})</summary>
 <ul class="news-list">
